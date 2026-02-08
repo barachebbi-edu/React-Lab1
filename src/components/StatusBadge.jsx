@@ -1,5 +1,5 @@
 function StatusBadge() {
-  const isOnline = true 
+  const isOnline = false //switch to true to see if its online
 
   return (
     <div>
